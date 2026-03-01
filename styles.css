@@ -1,0 +1,92 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: darkblue; /* Dark blue background */
+    padding: 30px 50px; /* Larger padding for a bigger header */
+    color: white;
+}
+
+.logo-image {
+    height: 100px; /* Larger logo image */
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li {
+    position: relative;
+    margin-right: 40px; /* Increased space between menu items */
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 24px; /* Larger text size */
+    padding: 15px;
+    display: inline-block;
+}
+
+h1 {
+    margin: 0;
+    font-size: 50px; /* Larger text size */
+    display: inline;
+}
+
+/* Dropdown Styles */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background-color: darkblue;
+    padding: 15px;
+    list-style: none;
+    margin: 0;
+    top: 100%; /* Positioned below the parent */
+    left: 0;
+    width: 250px; /* Wider dropdown menu */
+    border: 1px solid white; /* Line separator around dropdown */
+    border-radius: 5px; /* Rounded corners for a cleaner look */
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.submenu-menu {
+    display: none;
+    position: absolute;
+    left: 100%;
+    top: 0;
+    background-color: darkblue;
+    padding: 15px;
+    list-style: none;
+    margin: 0;
+    width: 250px; /* Wider submenu */
+    border: 1px solid white; /* Line separator around submenu */
+    border-radius: 5px; /* Rounded corners for a cleaner look */
+}
+
+.submenu:hover .submenu-menu {
+    display: block;
+}
+
+.dropdown-menu li, .submenu-menu li {
+    margin-bottom: 15px; /* Increased space between menu items */
+    border-bottom: 2px solid white; /* Line separator between items */
+    padding-bottom: 5px; /* Padding for better spacing */
+}
+
+.dropdown-menu li:last-child, .submenu-menu li:last-child {
+    margin-bottom: 0; /* No bottom margin for the last item */
+    border-bottom: none; /* Remove the border for the last item */
+}
